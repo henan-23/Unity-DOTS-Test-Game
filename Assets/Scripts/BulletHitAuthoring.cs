@@ -1,5 +1,6 @@
 using Unity.Collections;
 using Unity.Entities;
+using Unity.Mathematics;
 using Unity.Physics;
 using Unity.Physics.Systems;
 using Unity.Transforms;
@@ -9,28 +10,38 @@ public struct BulletHitData : IComponentData
 {
     public float MoveSpeed;
     public int AttackDamage;
+    public int PierceRemaining;
+    public int PierceCount;
+    public int SplitCount;
+    public bool IsSplitBullet;
+}
+
+public struct HitEnemyRecord : IBufferElementData
+{
+    public Entity EnemyEntity;
+}
+
+public struct PendingSplit : IComponentData
+{
+    public float3 Position;
+    public quaternion BaseRotation;
+    public int SplitCount;
+    public float MoveSpeed;
+    public int AttackDamage;
+    public int PierceRemaining;
 }
 
 public class BulletHitAuthoring : MonoBehaviour
 {
-    public float MoveSpeed;
-    public int AttackDamge;
-
     private class Baker : Baker<BulletHitAuthoring>
     {
         public override void Bake(BulletHitAuthoring authoring)
         {
             var entity = GetEntity(TransformUsageFlags.Dynamic);
-            AddComponent(
-                entity,
-                new BulletHitData
-                {
-                    MoveSpeed = authoring.MoveSpeed,
-                    AttackDamage = authoring.AttackDamge,
-                }
-            );
+            AddComponent<BulletHitData>(entity);
             AddComponent<DestroyEntityFlag>(entity);
             SetComponentEnabled<DestroyEntityFlag>(entity, false);
+            AddBuffer<HitEnemyRecord>(entity);
         }
     }
 }

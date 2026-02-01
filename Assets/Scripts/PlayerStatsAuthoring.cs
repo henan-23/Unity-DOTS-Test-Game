@@ -8,10 +8,12 @@ using UnityEngine;
 /// 玩家属性倍率
 public struct PlayerStats : IComponentData
 {
-    public float AttackDamageMultiplier;  // 攻击力倍率
-    public float AttackSpeedMultiplier;   // 攻击速度倍率  
-    public float MoveSpeedMultiplier;     // 移速倍率
-    public int MaxHealthBonus;            // 最大生命加成
+    public float AttackDamageMultiplier; // 攻击力倍率
+    public float AttackSpeedMultiplier; // 攻击速度倍率
+    public float MoveSpeedMultiplier; // 移速倍率
+    public int MaxHealthBonus; // 最大生命加成
+    public int BulletPierceCount; //子弹穿透次数
+    public int BulletSplitCount; //子弹分裂数量
 }
 
 /// 玩家等级
@@ -20,7 +22,7 @@ public struct PlayerLevel : IComponentData
     public int CurrentLevel;
     public int CurrentExp;
     public int ExpToNextLevel;
-    public int ExpIncreasePerLevel;  // 每级增加的经验需求
+    public int ExpIncreasePerLevel; // 每级增加的经验需求
 }
 
 /// 升级标记
@@ -47,11 +49,17 @@ public partial struct PlayerLevelUpCheckSystem : ISystem
 {
     public void OnUpdate(ref SystemState state)
     {
-        foreach (var (level, expCount, levelUpFlag, entity) in SystemAPI
-            .Query<RefRW<PlayerLevel>, RefRW<ExpBallsCollectedCount>, EnabledRefRW<LevelUpFlag>>()
-            .WithAll<PlayerTag>()
-            .WithDisabled<LevelUpFlag>()
-            .WithEntityAccess())
+        foreach (
+            var (level, expCount, levelUpFlag, entity) in SystemAPI
+                .Query<
+                    RefRW<PlayerLevel>,
+                    RefRW<ExpBallsCollectedCount>,
+                    EnabledRefRW<LevelUpFlag>
+                >()
+                .WithAll<PlayerTag>()
+                .WithDisabled<LevelUpFlag>()
+                .WithEntityAccess()
+        )
         {
             int totalExp = expCount.ValueRO.Value;
             int needExp = level.ValueRO.ExpToNextLevel;
@@ -76,12 +84,27 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
 {
     public void OnUpdate(ref SystemState state)
     {
-        foreach (var (stats, selectedUpgrade, moveSpeed, maxHealth, currentHealth, applyFlag, entity) in SystemAPI
-            .Query<RefRW<PlayerStats>, SelectedUpgrade, RefRW<CharacterMoveSpeed>,
-                   RefRW<CharacterMaxHitPoints>, RefRW<CharacterCurrentHitPoints>,
-                   EnabledRefRW<ApplyUpgradeFlag>>()
-            .WithAll<PlayerTag>()
-            .WithEntityAccess())
+        foreach (
+            var (
+                stats,
+                selectedUpgrade,
+                moveSpeed,
+                maxHealth,
+                currentHealth,
+                applyFlag,
+                entity
+            ) in SystemAPI
+                .Query<
+                    RefRW<PlayerStats>,
+                    SelectedUpgrade,
+                    RefRW<CharacterMoveSpeed>,
+                    RefRW<CharacterMaxHitPoints>,
+                    RefRW<CharacterCurrentHitPoints>,
+                    EnabledRefRW<ApplyUpgradeFlag>
+                >()
+                .WithAll<PlayerTag>()
+                .WithEntityAccess()
+        )
         {
             switch (selectedUpgrade.Type)
             {
@@ -109,7 +132,15 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
                     int healthBonus = (int)selectedUpgrade.Value;
                     stats.ValueRW.MaxHealthBonus += healthBonus;
                     maxHealth.ValueRW.Value += healthBonus;
-                    currentHealth.ValueRW.Value += healthBonus;  // 同时恢复增加的血量
+                    currentHealth.ValueRW.Value += healthBonus; // 同时恢复增加的血量
+                    break;
+
+                case UpgradeType.BulletPierce:
+                    stats.ValueRW.BulletPierceCount += (int)selectedUpgrade.Value;
+                    break;
+
+                case UpgradeType.BulletSplit:
+                    stats.ValueRW.BulletSplitCount += (int)selectedUpgrade.Value;
                     break;
             }
 

@@ -35,6 +35,8 @@ public struct InitializeCameraTargetTag : IComponentData { }
 public struct PlayerAttackData : IComponentData
 {
     public Entity AttackPrefab;
+    public float BaseBulletSpeed;
+    public int BaseBulletDamage;
     public float CooldownTime;
     public float3 DetectionSize;
     public CollisionFilter CollisionFilter;
@@ -70,8 +72,13 @@ public class PlayerAuthoring : MonoBehaviour
     public float DetectionSize;
     public GameObject WorldUIPrefab;
 
+    [Header("子弹属性")]
+    public float baseBulletSpeed = 10f;
+    public int baseBulletDamage = 10;
+
     [Header("升级系统")]
     public int baseExpToNextLevel = 10;
+
     [Tooltip("每级增加的经验需求")]
     public int expIncreasePerLevel = 5;
 
@@ -101,6 +108,8 @@ public class PlayerAuthoring : MonoBehaviour
                     CooldownTime = authoring.CooldownTime,
                     DetectionSize = new float3(authoring.DetectionSize),
                     CollisionFilter = attackCollisionFilter,
+                    BaseBulletDamage = authoring.baseBulletDamage,
+                    BaseBulletSpeed = authoring.baseBulletSpeed,
                 }
             );
             AddComponent<PlayerCooldownExpirationTimestamp>(entity);
@@ -109,21 +118,29 @@ public class PlayerAuthoring : MonoBehaviour
             AddComponent(entity, new PlayerWorldUIPrefab { Value = authoring.WorldUIPrefab });
 
             // 升级系统组件
-            AddComponent(entity, new PlayerStats
-            {
-                AttackDamageMultiplier = 1f,
-                AttackSpeedMultiplier = 1f,
-                MoveSpeedMultiplier = 1f,
-                MaxHealthBonus = 0,
-            });
+            AddComponent(
+                entity,
+                new PlayerStats
+                {
+                    AttackDamageMultiplier = 1f,
+                    AttackSpeedMultiplier = 1f,
+                    MoveSpeedMultiplier = 1f,
+                    MaxHealthBonus = 0,
+                    BulletPierceCount = 0,
+                    BulletSplitCount = 0,
+                }
+            );
 
-            AddComponent(entity, new PlayerLevel
-            {
-                CurrentLevel = 1,
-                CurrentExp = 0,
-                ExpToNextLevel = authoring.baseExpToNextLevel,
-                ExpIncreasePerLevel = authoring.expIncreasePerLevel,
-            });
+            AddComponent(
+                entity,
+                new PlayerLevel
+                {
+                    CurrentLevel = 1,
+                    CurrentExp = 0,
+                    ExpToNextLevel = authoring.baseExpToNextLevel,
+                    ExpIncreasePerLevel = authoring.expIncreasePerLevel,
+                }
+            );
 
             AddComponent<LevelUpFlag>(entity);
             SetComponentEnabled<LevelUpFlag>(entity, false);
@@ -135,7 +152,6 @@ public class PlayerAuthoring : MonoBehaviour
         }
     }
 }
-
 
 [UpdateInGroup(typeof(InitializationSystemGroup))]
 public partial struct CameraInitializationSystem : ISystem
@@ -223,8 +239,10 @@ public partial struct GlobalTimeUpdateSystem : ISystem
     }
 }
 
+[BurstCompile]
 public partial struct PlayerAttackSystem : ISystem
 {
+    [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
         var elapsedTime = SystemAPI.Time.ElapsedTime;
@@ -233,11 +251,14 @@ public partial struct PlayerAttackSystem : ISystem
         var ecb = ecbSystem.CreateCommandBuffer(state.WorldUnmanaged);
         var physicsWorldSingleton = SystemAPI.GetSingleton<PhysicsWorldSingleton>();
         foreach (
-            var (expirationTimestamp, attackData, transform) in SystemAPI.Query<
-                RefRW<PlayerCooldownExpirationTimestamp>,
-                PlayerAttackData,
-                LocalTransform
-            >()
+            var (expirationTimestamp, attackData, transform, stats, entity) in SystemAPI
+                .Query<
+                    RefRW<PlayerCooldownExpirationTimestamp>,
+                    PlayerAttackData,
+                    LocalTransform,
+                    PlayerStats
+                >()
+                .WithEntityAccess()
         )
         {
             if (expirationTimestamp.ValueRO.Value > elapsedTime)
@@ -279,6 +300,18 @@ public partial struct PlayerAttackSystem : ISystem
                 newAttack,
                 LocalTransform.FromPositionRotation(spawnPosition, spawnRotation)
             );
+            ecb.SetComponent(
+                newAttack,
+                new BulletHitData
+                {
+                    MoveSpeed = attackData.BaseBulletSpeed,
+                    AttackDamage = attackData.BaseBulletDamage,
+                    PierceRemaining = stats.BulletPierceCount,
+                    PierceCount = stats.BulletPierceCount,
+                    SplitCount = stats.BulletSplitCount,
+                    IsSplitBullet = false,
+                }
+            );
 
             expirationTimestamp.ValueRW.Value = elapsedTime + attackData.CooldownTime;
         }
@@ -307,7 +340,6 @@ public partial struct UpdateGameUISystem : ISystem
 
     public void OnDestroy(ref SystemState state) { }
 }
-
 
 [BurstCompile]
 public partial struct PlayerWorldUISystem : ISystem

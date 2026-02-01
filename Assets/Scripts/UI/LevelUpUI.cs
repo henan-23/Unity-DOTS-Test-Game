@@ -106,13 +106,13 @@ public class LevelUpUI : MonoBehaviour
             yield return new WaitForSecondsRealtime(0.1f);
             waitTime += 0.1f;
         }
-        
+
         if (UpgradeOptionsManager.Instance == null)
         {
             Debug.LogError("等待超时：UpgradeOptionsManager未初始化");
             yield break;
         }
-        
+
         ShowUpgradeOptions();
     }
 

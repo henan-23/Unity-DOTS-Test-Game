@@ -202,8 +202,7 @@ public partial struct EnemyCountUpdateSystem : ISystem
     {
         var enemyQuery = SystemAPI.QueryBuilder().WithAll<EnemyTag>().Build();
         int enemyCount = enemyQuery.CalculateEntityCount();
-        
+
         InGameUI.Instance?.UpdateEnemyCount(enemyCount);
     }
 }
-
