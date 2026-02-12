@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2203221432258765238}
   - component: {fileID: 672561538072934086}
   - component: {fileID: 8698923806473392266}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: ExpBallPrefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}

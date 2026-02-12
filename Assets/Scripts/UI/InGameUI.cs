@@ -21,6 +21,11 @@ public class InGameUI : MonoBehaviour
     private float _fpsTimer;
     private int _frameCount;
 
+    // 缓存上次的值，只在变化时更新文本
+    private int _lastLevel = -1;
+    private int _lastEnemyCount = -1;
+    private int _lastFps = -1;
+
     void Awake()
     {
         Instance = this;
@@ -41,7 +46,13 @@ public class InGameUI : MonoBehaviour
             _fpsTimer += Time.unscaledDeltaTime;
             if (_fpsTimer > 0.5f)
             {
-                fpsText.text = $"FPS: {(_frameCount / _fpsTimer):F0}";
+                int fps = (int)(_frameCount / _fpsTimer);
+                if (fps != _lastFps)
+                {
+                    _lastFps = fps;
+                    // SetText 使用模板参数避免字符串分配
+                    fpsText.SetText("FPS: {0}", fps);
+                }
                 _frameCount = 0;
                 _fpsTimer = 0;
             }
@@ -56,17 +67,19 @@ public class InGameUI : MonoBehaviour
 
     public void UpdateLevelText(int level)
     {
-        if (levelText != null)
+        if (levelText != null && level != _lastLevel)
         {
-            levelText.text = $"Lv.{level}";
+            _lastLevel = level;
+            levelText.SetText("Lv.{0}", level);
         }
     }
 
     public void UpdateEnemyCount(int count)
     {
-        if (enemyCountText != null)
+        if (enemyCountText != null && count != _lastEnemyCount)
         {
-            enemyCountText.text = $"敌人: {count}";
+            _lastEnemyCount = count;
+            enemyCountText.SetText("敌人: {0}", count);
         }
     }
 }

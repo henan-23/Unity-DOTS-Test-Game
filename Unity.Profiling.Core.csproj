@@ -44,6 +44,36 @@
   </PropertyGroup>
   <ItemGroup>
     <Analyzer Include="C:\Users\nan\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.2.1\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.VisualBasic.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.CSharp.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -542,12 +572,28 @@
       <HintPath>C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\UnityEditor.WindowsStandalone.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.VisualBasic">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.YamlDotNet">
       <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="System.Threading.Channels">
+      <HintPath>Assets\Packages\System.Threading.Channels.8.0.0\lib\netstandard2.1\System.Threading.Channels.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Cecil.Awesome">
       <HintPath>Library\PackageCache\com.unity.entities@8cc175c78756\Unity.Entities.CodeGen\Unity.Cecil.Awesome.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Runtime">
+      <HintPath>Assets\Packages\System.Composition.Runtime.9.0.0\lib\netstandard2.0\System.Composition.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -558,12 +604,40 @@
       <HintPath>Library\PackageCache\com.unity.ext.nunit@031a54704bff\net40\unity-custom\nunit.framework.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Coffee.SoftMaskForUGUI.R">
+      <HintPath>Library\PackageCache\com.coffee.softmask-for-ugui@cfe00c1b8df7\Runtime\Coffee.SoftMaskForUGUI.R.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Metadata">
+      <HintPath>Assets\Packages\System.Reflection.Metadata.9.0.0\lib\netstandard2.0\System.Reflection.Metadata.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Plastic.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@e566cd3e7623\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.batteries_v2">
+      <HintPath>Assets\Packages\SQLitePCLRaw.config.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.batteries_v2.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.TypedParts">
+      <HintPath>Assets\Packages\System.Composition.TypedParts.9.0.0\lib\netstandard2.0\System.Composition.TypedParts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Plastic.Newtonsoft.Json">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@e566cd3e7623\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Convention">
+      <HintPath>Assets\Packages\System.Composition.Convention.9.0.0\lib\netstandard2.0\System.Composition.Convention.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="log4netPlastic">
@@ -582,8 +656,48 @@
       <HintPath>Library\PackageCache\com.unity.collab-proxy@e566cd3e7623\Lib\Editor\unityplastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="System.Text.Encoding.CodePages">
+      <HintPath>Assets\Packages\System.Text.Encoding.CodePages.8.0.0\lib\netstandard2.0\System.Text.Encoding.CodePages.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.VisualBasic.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Hosting">
+      <HintPath>Assets\Packages\System.Composition.Hosting.9.0.0\lib\netstandard2.0\System.Composition.Hosting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipelines">
+      <HintPath>Assets\Packages\System.IO.Pipelines.9.0.0\lib\netstandard2.0\System.IO.Pipelines.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.AttributedModel">
+      <HintPath>Assets\Packages\System.Composition.AttributedModel.9.0.0\lib\netstandard2.0\System.Composition.AttributedModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.core">
+      <HintPath>Assets\Packages\SQLitePCLRaw.core.3.0.2\lib\netstandard2.0\SQLitePCLRaw.core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="NuGetForUnity.PluginAPI">
+      <HintPath>Library\PackageCache\com.github-glitchenzo.nugetforunity@1c1553136be4\Editor\PluginAPI\NuGetForUnity.PluginAPI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.provider.e_sqlite3">
+      <HintPath>Assets\Packages\SQLitePCLRaw.provider.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.provider.e_sqlite3.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
@@ -594,12 +708,20 @@
       <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.Workspaces.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Humanizer">
+      <HintPath>Assets\Packages\Humanizer.Core.2.14.1\lib\netstandard2.0\Humanizer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
       <HintPath>Library\PackageCache\com.unity.collections@14e905e9bd30\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Coffee.SoftMaskForUGUI.R">
-      <HintPath>Library\PackageCache\com.coffee.softmask-for-ugui@cfe00c1b8df7\Runtime\Coffee.SoftMaskForUGUI.R.dll</HintPath>
+    <Reference Include="System.Collections.Immutable">
+      <HintPath>Assets\Packages\System.Collections.Immutable.9.0.0\lib\netstandard2.0\System.Collections.Immutable.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">

@@ -44,6 +44,36 @@
   </PropertyGroup>
   <ItemGroup>
     <Analyzer Include="C:\Users\nan\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.2.1\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.VisualBasic.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.CSharp.Analyzers.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <Analyzer Include="C:\Users\nan\DOTS Test\Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -62,101 +92,221 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
-    <Compile Include="Assets\Scripts\DestroyEntitySystem.cs" />
-    <Compile Include="Assets\Scripts\UpgradeOptionsManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
+    <Compile Include="Assets\Scripts\Upgrade\UpgradeOptionsManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
-    <Compile Include="Assets\Scripts\UpgradeOptionSO.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemySpawnerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
-    <Compile Include="Assets\Scripts\CameraTargetSigleton.cs" />
+    <Compile Include="Assets\Scripts\Core\DestroyEntitySystem.cs" />
+    <Compile Include="Assets\Scripts\Core\CameraTargetBridge.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMPro_InstructionOverlay.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
-    <Compile Include="Assets\Scripts\PlayerStatsAuthoring.cs" />
-    <Compile Include="Assets\Scripts\EnemySpawnerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Scripts\Test\MemoryBenchmark.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
-    <Compile Include="Assets\Scripts\ExpBallAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\InGameUI.cs" />
-    <Compile Include="Assets\Scripts\PlayerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexZoom.cs" />
+    <Compile Include="Assets\Scripts\Core\GameOverSystem.cs" />
+    <Compile Include="Assets\Scripts\Core\SpatialHash.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerStatsAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\WarpTextExample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ShaderPropAnimator.cs" />
+    <Compile Include="Assets\Scripts\Combat\ExpBallAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\PauseGameUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
     <Compile Include="Assets\Scripts\UI\GameUIController.cs" />
     <Compile Include="Assets\Scripts\UI\LevelUpUI.cs" />
+    <Compile Include="Assets\Scripts\Combat\BulletHitAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\GamerOverUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
+    <Compile Include="Assets\Scripts\Core\CharacterAuthoring.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyRangedAttackSystem.cs" />
+    <Compile Include="Assets\Scripts\UI\UIEventBridge.cs" />
+    <Compile Include="Assets\Scripts\Combat\CollectAllExpBallPropAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
+    <Compile Include="Assets\Scripts\Core\BillboardAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
     <Compile Include="Assets\Scripts\Test\MoveSpeedComponent.cs" />
+    <Compile Include="Assets\Scripts\Upgrade\UpgradeOptionSO.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
-    <Compile Include="Assets\Scripts\BulletHitAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyDefinitionSO.cs" />
+    <Compile Include="Assets\Scripts\UI\UIEventDataAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\MainMenuUI.cs" />
-    <Compile Include="Assets\Scripts\EnemyAuthoring.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyPatrolSystem.cs" />
     <Compile Include="Assets\Settings\PlayerInput.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyAuthoring.cs" />
+    <Compile Include="Assets\Scripts\Core\GamePerformance.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventCheck.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyBlobAsset.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyBehaviorTags.cs" />
     <Compile Include="Assets\Scripts\Test\MovementJobTest.cs" />
-    <Compile Include="Assets\Scripts\CharacterAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
     <Compile Include="Assets\Scripts\Test\MoveSpeedAuthoring.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\Packages\System.Text.Encoding.CodePages.8.0.0\lib\netstandard2.0\System.Text.Encoding.CodePages.xml" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.dll" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Roboto-Bold - License.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader" />
+    <None Include="Assets\Packages\System.Threading.Channels.8.0.0\lib\netstandard2.1\System.Threading.Channels.dll" />
+    <None Include="Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.dll" />
+    <None Include="Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\System.Composition.Runtime.9.0.0\lib\netstandard2.0\System.Composition.Runtime.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.Composition.AttributedModel.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.CSharp.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.xml" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Unity - OFL.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
+    <None Include="Assets\Packages\System.Reflection.Metadata.9.0.0\lib\netstandard2.0\System.Reflection.Metadata.dll" />
+    <None Include="Assets\Packages\System.IO.Pipelines.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Composition.TypedParts.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.CSharp.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.dll" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Oswald-Bold - OFL.txt" />
+    <None Include="Assets\Packages\System.Composition.Convention.9.0.0\useSharedDesignerContext.txt" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Roboto-Bold - AFL.txt" />
+    <None Include="Assets\Packages\System.Composition.9.0.0\THIRD-PARTY-NOTICES.TXT" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF-SoftMaskable-Unity6.shader" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF SSD-SoftMaskable-Unity6.shader" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Anton OFL.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.xml" />
+    <None Include="Assets\Packages\Humanizer.Core.2.14.1\lib\netstandard2.0\Humanizer.xml" />
+    <None Include="Assets\Packages\System.Composition.Convention.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\System.Composition.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Composition.TypedParts.9.0.0\useSharedDesignerContext.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.CSharp.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <None Include="Assets\Packages\System.Composition.Convention.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Text.Encoding.CodePages.8.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\SQLitePCLRaw.config.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.batteries_v2.dll" />
+    <None Include="Assets\Packages\System.Composition.Hosting.9.0.0\useSharedDesignerContext.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\Packages\System.Composition.TypedParts.9.0.0\lib\netstandard2.0\System.Composition.TypedParts.dll" />
+    <None Include="Assets\Packages\System.Reflection.Metadata.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.xml" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\es\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\de\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.Composition.AttributedModel.9.0.0\lib\netstandard2.0\System.Composition.AttributedModel.xml" />
+    <None Include="Assets\Packages\System.Composition.TypedParts.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Composition.Convention.9.0.0\lib\netstandard2.0\System.Composition.Convention.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Threading.Channels.8.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\System.Composition.Hosting.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Threading.Channels.8.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Text.Encoding.CodePages.8.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\System.Composition.Convention.9.0.0\lib\netstandard2.0\System.Composition.Convention.xml" />
+    <None Include="Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\System.Reflection.Metadata.9.0.0\lib\netstandard2.0\System.Reflection.Metadata.xml" />
+    <None Include="Assets\Packages\System.Composition.Runtime.9.0.0\lib\netstandard2.0\System.Composition.Runtime.xml" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\Packages\System.Composition.Runtime.9.0.0\useSharedDesignerContext.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
+    <None Include="Assets\Packages\System.Collections.Immutable.9.0.0\THIRD-PARTY-NOTICES.TXT" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\Packages\System.Text.Encoding.CodePages.8.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.CSharp.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.Workspaces.xml" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_Bitmap-SoftMaskable-Unity6.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF Overlay-SoftMaskable-Unity6.shader" />
+    <None Include="Assets\Packages\System.Text.Encoding.CodePages.8.0.0\lib\netstandard2.0\System.Text.Encoding.CodePages.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
+    <None Include="Assets\Packages\System.Composition.Runtime.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\System.Collections.Immutable.9.0.0\lib\netstandard2.0\System.Collections.Immutable.xml" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll" />
+    <None Include="Assets\Packages\System.Composition.Hosting.9.0.0\lib\netstandard2.0\System.Composition.Hosting.dll" />
+    <None Include="Assets\Packages\System.IO.Pipelines.9.0.0\lib\netstandard2.0\System.IO.Pipelines.xml" />
+    <None Include="Assets\Packages\System.Composition.Runtime.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.xml" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\it\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ja\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.Collections.Immutable.9.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\fr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\Packages\SourceGear.sqlite3.3.50.4.2\runtimes\win-x64\native\e_sqlite3.dll" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF-Mobile-SoftMaskable-Unity6.shader" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF-Mobile SSD-SoftMaskable-Unity6.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pt-BR\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.IO.Pipelines.9.0.0\lib\netstandard2.0\System.IO.Pipelines.dll" />
+    <None Include="Assets\Packages\System.Composition.9.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\System.Composition.AttributedModel.9.0.0\lib\netstandard2.0\System.Composition.AttributedModel.dll" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_SDF-Mobile Overlay-SoftMaskable-Unity6.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.dll" />
+    <None Include="Assets\Packages\SQLitePCLRaw.core.3.0.2\lib\netstandard2.0\SQLitePCLRaw.core.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.Composition.Hosting.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\System.Threading.Channels.8.0.0\lib\netstandard2.1\System.Threading.Channels.xml" />
+    <None Include="Assets\Packages\SQLitePCLRaw.provider.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.provider.e_sqlite3.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hant\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\cs\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\Packages\System.Threading.Channels.8.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Workspaces.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.Workspaces.dll" />
+    <None Include="Assets\Packages\Humanizer.Core.2.14.1\lib\netstandard2.0\Humanizer.dll" />
+    <None Include="Assets\Packages\System.IO.Pipelines.9.0.0\THIRD-PARTY-NOTICES.TXT" />
+    <None Include="Assets\Packages\System.Composition.AttributedModel.9.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\SourceGear.sqlite3.3.50.4.2\runtimes\win-x86\native\e_sqlite3.dll" />
+    <None Include="Assets\Packages\System.Collections.Immutable.9.0.0\lib\netstandard2.0\System.Collections.Immutable.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
+    <None Include="Assets\Packages\System.Collections.Immutable.9.0.0\LICENSE.TXT" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
+    <None Include="Assets\Packages\System.Reflection.Metadata.9.0.0\useSharedDesignerContext.txt" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\pl\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\System.Reflection.Metadata.9.0.0\THIRD-PARTY-NOTICES.TXT" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\tr\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Workspaces.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.Workspaces.xml" />
+    <None Include="Assets\Packages\System.Composition.Hosting.9.0.0\lib\netstandard2.0\System.Composition.Hosting.xml" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\ru\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
     <None Include="Assets\Samples\UI Soft Mask\3.5.0\TextMeshPro Support (Unity 6)\Hidden-TMP_Bitmap-Mobile-SoftMaskable-Unity6.shader" />
+    <None Include="Assets\Packages\System.Composition.TypedParts.9.0.0\lib\netstandard2.0\System.Composition.TypedParts.xml" />
+    <None Include="Assets\Packages\System.IO.Pipelines.9.0.0\useSharedDesignerContext.txt" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\cs\Microsoft.CodeAnalysis.CSharp.Analyzers.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.xml" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\ThirdPartyNotices.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\zh-Hans\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\Microsoft.CodeAnalysis.VisualBasic.Analyzers.dll" />
     <None Include="Assets\TextMesh Pro\Examples &amp; Extras\Fonts\Bangers - OFL.txt" />
+    <None Include="Assets\Packages\System.Composition.AttributedModel.9.0.0\LICENSE.TXT" />
+    <None Include="Assets\Packages\Microsoft.CodeAnalysis.Analyzers.3.11.0\analyzers\dotnet\vb\ko\Microsoft.CodeAnalysis.Analyzers.resources.dll" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -631,8 +781,24 @@
       <HintPath>C:\Program Files\Unity\Hub\DownLoad\6000.0.66f1\Editor\Data\Managed\UnityEngine\UnityEditor.XRModule.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.VisualBasic">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Channels">
+      <HintPath>Assets\Packages\System.Threading.Channels.8.0.0\lib\netstandard2.1\System.Threading.Channels.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Cecil.Awesome">
       <HintPath>Library\PackageCache\com.unity.entities@8cc175c78756\Unity.Entities.CodeGen\Unity.Cecil.Awesome.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>Assets\Packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Runtime">
+      <HintPath>Assets\Packages\System.Composition.Runtime.9.0.0\lib\netstandard2.0\System.Composition.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -643,24 +809,96 @@
       <HintPath>Library\PackageCache\com.unity.ext.nunit@031a54704bff\net40\unity-custom\nunit.framework.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Coffee.SoftMaskForUGUI.R">
+      <HintPath>Library\PackageCache\com.coffee.softmask-for-ugui@cfe00c1b8df7\Runtime\Coffee.SoftMaskForUGUI.R.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Metadata">
+      <HintPath>Assets\Packages\System.Reflection.Metadata.9.0.0\lib\netstandard2.0\System.Reflection.Metadata.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.batteries_v2">
+      <HintPath>Assets\Packages\SQLitePCLRaw.config.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.batteries_v2.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.TypedParts">
+      <HintPath>Assets\Packages\System.Composition.TypedParts.9.0.0\lib\netstandard2.0\System.Composition.TypedParts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Convention">
+      <HintPath>Assets\Packages\System.Composition.Convention.9.0.0\lib\netstandard2.0\System.Composition.Convention.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="System.IO.Hashing">
       <HintPath>Library\PackageCache\com.unity.collections@14e905e9bd30\Unity.Collections.Tests\System.IO.Hashing\System.IO.Hashing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages">
+      <HintPath>Assets\Packages\System.Text.Encoding.CodePages.8.0.0\lib\netstandard2.0\System.Text.Encoding.CodePages.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.VisualBasic.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.VisualBasic.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.Hosting">
+      <HintPath>Assets\Packages\System.Composition.Hosting.9.0.0\lib\netstandard2.0\System.Composition.Hosting.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="System.IO.Pipelines">
+      <HintPath>Assets\Packages\System.IO.Pipelines.9.0.0\lib\netstandard2.0\System.IO.Pipelines.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Composition.AttributedModel">
+      <HintPath>Assets\Packages\System.Composition.AttributedModel.9.0.0\lib\netstandard2.0\System.Composition.AttributedModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.core">
+      <HintPath>Assets\Packages\SQLitePCLRaw.core.3.0.2\lib\netstandard2.0\SQLitePCLRaw.core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.provider.e_sqlite3">
+      <HintPath>Assets\Packages\SQLitePCLRaw.provider.e_sqlite3.3.0.2\lib\netstandard2.0\SQLitePCLRaw.provider.e_sqlite3.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Mono.Cecil">
       <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.Workspaces">
+      <HintPath>Assets\Packages\Microsoft.CodeAnalysis.Workspaces.Common.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.Workspaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Humanizer">
+      <HintPath>Assets\Packages\Humanizer.Core.2.14.1\lib\netstandard2.0\Humanizer.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
       <HintPath>Library\PackageCache\com.unity.collections@14e905e9bd30\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Coffee.SoftMaskForUGUI.R">
-      <HintPath>Library\PackageCache\com.coffee.softmask-for-ugui@cfe00c1b8df7\Runtime\Coffee.SoftMaskForUGUI.R.dll</HintPath>
+    <Reference Include="System.Collections.Immutable">
+      <HintPath>Assets\Packages\System.Collections.Immutable.9.0.0\lib\netstandard2.0\System.Collections.Immutable.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">
@@ -1155,47 +1393,33 @@
       <HintPath>Library\ScriptAssemblies\Coffee.SoftMaskForUGUI.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="MCPForUnity.Runtime">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MCPForUnity.Editor">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Coffee.SoftMaskForUGUI">
       <HintPath>Library\ScriptAssemblies\Coffee.SoftMaskForUGUI.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="Unity.Entities.Editor.csproj" />
     <ProjectReference Include="Unity.Physics.Editor.csproj" />
-    <ProjectReference Include="Unity.Numerics.Linear.Solvers.Lowlevel.csproj" />
     <ProjectReference Include="UnityEditor.UI.Analytics.csproj" />
-    <ProjectReference Include="Unity.InputSystem.ForUI.csproj" />
-    <ProjectReference Include="UnityEditor.UI.csproj" />
-    <ProjectReference Include="Unity.Searcher.Editor.csproj" />
-    <ProjectReference Include="Unity.Rider.Editor.csproj" />
     <ProjectReference Include="Unity.AI.Navigation.csproj" />
-    <ProjectReference Include="Unity.Transforms.Hybrid.csproj" />
-    <ProjectReference Include="Unity.RenderPipeline.Universal.ShaderLibrary.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Universal.Shaders.csproj" />
     <ProjectReference Include="Unity.Cinemachine.Editor.csproj" />
     <ProjectReference Include="Unity.Numerics.Linear.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.Shared.csproj" />
-    <ProjectReference Include="Unity.Timeline.Editor.csproj" />
     <ProjectReference Include="Unity.ShaderGraph.Editor.csproj" />
     <ProjectReference Include="Unity.Timeline.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Core.Editor.Shared.csproj" />
-    <ProjectReference Include="UnityEngine.UI.csproj" />
-    <ProjectReference Include="Unity.Entities.UI.Editor.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Core.ShaderLibrary.csproj" />
     <ProjectReference Include="Unity.PlasticSCM.Editor.csproj" />
     <ProjectReference Include="Unity.Multiplayer.Center.Editor.csproj" />
-    <ProjectReference Include="Unity.Splines.csproj" />
-    <ProjectReference Include="Unity.ScriptableBuildPipeline.Editor.csproj" />
-    <ProjectReference Include="Unity.Mathematics.Editor.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.GPUDriven.Runtime.csproj" />
-    <ProjectReference Include="Unity.Cinemachine.csproj" />
-    <ProjectReference Include="Unity.ScriptableBuildPipeline.csproj" />
-    <ProjectReference Include="Unity.Collections.csproj" />
     <ProjectReference Include="PPv2URPConverters.csproj" />
     <ProjectReference Include="Unity.Serialization.csproj" />
-    <ProjectReference Include="Unity.Rendering.LightTransport.Editor.csproj" />
-    <ProjectReference Include="Unity.Physics.csproj" />
     <ProjectReference Include="Unity.VisualScripting.Core.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Universal.Config.Runtime.csproj" />
     <ProjectReference Include="Unity.Splines.Editor.csproj" />
@@ -1204,49 +1428,71 @@
     <ProjectReference Include="Unity.Physics.Hybrid.csproj" />
     <ProjectReference Include="Unity.Collections.Editor.csproj" />
     <ProjectReference Include="Unity.Profiling.Core.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.csproj" />
     <ProjectReference Include="Unity.VisualScripting.Shared.Editor.csproj" />
     <ProjectReference Include="Unity.VisualScripting.Core.Editor.csproj" />
-    <ProjectReference Include="Unity.Multiplayer.Center.Common.csproj" />
     <ProjectReference Include="Unity.AI.Navigation.Updater.csproj" />
     <ProjectReference Include="Unity.Mathematics.Extensions.csproj" />
-    <ProjectReference Include="Unity.Entities.Hybrid.csproj" />
+    <ProjectReference Include="Unity.Entities.Graphics.Editor.csproj" />
     <ProjectReference Include="Unity.Entities.Build.csproj" />
     <ProjectReference Include="Unity.Numerics.Memory.csproj" />
+    <ProjectReference Include="Unity.TextMeshPro.csproj" />
+    <ProjectReference Include="Unity.VisualScripting.SettingsProvider.Editor.csproj" />
+    <ProjectReference Include="Unity.Deformations.csproj" />
+    <ProjectReference Include="Unity.Settings.Editor.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Universal.Runtime.csproj" />
+    <ProjectReference Include="Unity.VisualScripting.State.csproj" />
+    <ProjectReference Include="Unity.AI.Navigation.Editor.ConversionSystem.csproj" />
+    <ProjectReference Include="Unity.Entities.Graphics.csproj" />
+    <ProjectReference Include="Unity.Mathematics.Extensions.Hybrid.csproj" />
+    <ProjectReference Include="Unity.Numerics.Random.csproj" />
+    <ProjectReference Include="Unity.Scenes.Editor.csproj" />
+    <ProjectReference Include="Unity.Entities.Editor.Properties.csproj" />
+    <ProjectReference Include="Unity.Numerics.Linear.Sparse.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.csproj" />
+    <ProjectReference Include="Unity.VisualScripting.Flow.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Universal.2D.Runtime.csproj" />
+    <ProjectReference Include="Unity.Numerics.Linear.Solvers.Lowlevel.csproj" />
+    <ProjectReference Include="Unity.InputSystem.ForUI.csproj" />
+    <ProjectReference Include="UnityEditor.UI.csproj" />
+    <ProjectReference Include="Unity.Searcher.Editor.csproj" />
+    <ProjectReference Include="Unity.Rider.Editor.csproj" />
+    <ProjectReference Include="Unity.Transforms.Hybrid.csproj" />
+    <ProjectReference Include="Unity.RenderPipeline.Universal.ShaderLibrary.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Universal.Shaders.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.Shared.csproj" />
+    <ProjectReference Include="Unity.Timeline.Editor.csproj" />
+    <ProjectReference Include="Unity.RenderPipelines.Core.Editor.Shared.csproj" />
+    <ProjectReference Include="UnityEngine.UI.csproj" />
+    <ProjectReference Include="Unity.Entities.UI.Editor.csproj" />
+    <ProjectReference Include="Unity.Splines.csproj" />
+    <ProjectReference Include="Unity.ScriptableBuildPipeline.Editor.csproj" />
+    <ProjectReference Include="Unity.Mathematics.Editor.csproj" />
+    <ProjectReference Include="Unity.Cinemachine.csproj" />
+    <ProjectReference Include="Unity.ScriptableBuildPipeline.csproj" />
+    <ProjectReference Include="Unity.Collections.csproj" />
+    <ProjectReference Include="Unity.Rendering.LightTransport.Editor.csproj" />
+    <ProjectReference Include="Unity.Physics.csproj" />
+    <ProjectReference Include="Unity.Entities.Hybrid.csproj" />
+    <ProjectReference Include="Unity.Multiplayer.Center.Common.csproj" />
     <ProjectReference Include="Unity.VisualScripting.Flow.Editor.csproj" />
     <ProjectReference Include="Unity.Transforms.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.csproj" />
-    <ProjectReference Include="Unity.TextMeshPro.csproj" />
     <ProjectReference Include="Unity.Scenes.csproj" />
-    <ProjectReference Include="Unity.Entities.Graphics.Editor.csproj" />
-    <ProjectReference Include="Unity.VisualScripting.SettingsProvider.Editor.csproj" />
     <ProjectReference Include="Unity.VisualScripting.State.Editor.csproj" />
     <ProjectReference Include="Unity.AI.Navigation.Editor.csproj" />
     <ProjectReference Include="Unity.Mathematics.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Core.Editor.csproj" />
-    <ProjectReference Include="Unity.Deformations.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Universal.Runtime.csproj" />
-    <ProjectReference Include="Unity.VisualScripting.State.csproj" />
-    <ProjectReference Include="Unity.AI.Navigation.Editor.ConversionSystem.csproj" />
-    <ProjectReference Include="Unity.Settings.Editor.csproj" />
-    <ProjectReference Include="Unity.Entities.Graphics.csproj" />
     <ProjectReference Include="Unity.TextMeshPro.Editor.csproj" />
     <ProjectReference Include="Unity.Burst.Editor.csproj" />
     <ProjectReference Include="Unity.Entities.Hybrid.HybridComponents.csproj" />
-    <ProjectReference Include="Unity.Mathematics.Extensions.Hybrid.csproj" />
     <ProjectReference Include="Unity.Burst.csproj" />
     <ProjectReference Include="Unity.VisualStudio.Editor.csproj" />
-    <ProjectReference Include="Unity.Numerics.Random.csproj" />
-    <ProjectReference Include="Unity.Scenes.Editor.csproj" />
-    <ProjectReference Include="Unity.Entities.Editor.Properties.csproj" />
     <ProjectReference Include="Unity.Entities.UI.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.csproj" />
     <ProjectReference Include="Unity.Entities.csproj" />
-    <ProjectReference Include="Unity.VisualScripting.Flow.csproj" />
-    <ProjectReference Include="Unity.Numerics.Linear.Sparse.csproj" />
     <ProjectReference Include="Unity.Rendering.LightTransport.Runtime.csproj" />
     <ProjectReference Include="Unity.Numerics.Linear.Dense.csproj" />
     <ProjectReference Include="Unity.InputSystem.csproj" />
-    <ProjectReference Include="Unity.RenderPipelines.Universal.2D.Runtime.csproj" />
+    <ProjectReference Include="Unity.Entities.Editor.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>

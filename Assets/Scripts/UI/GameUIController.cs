@@ -42,7 +42,6 @@ public class GameUIController : MonoBehaviour
 
     public void ShowLevelUpUI()
     {
-        Debug.Log($"ShowLevelUpUI调用，levelUpUI引用: {(levelUpUI != null ? "有" : "无")}");
         if (levelUpUI != null)
         {
             levelUpUI.gameObject.SetActive(true);

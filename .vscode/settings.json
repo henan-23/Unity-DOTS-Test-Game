@@ -67,11 +67,15 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
+    // 或者更推荐这个设置：平时隐藏，按住 Ctrl+Alt 时显示
+    "editor.inlayHints.enabled": "offUnlessPressed",
     "dotnet.defaultSolution": "DOTS Test.slnx",
     "[csharp]": {
         "editor.codeActionsOnSave": {
             "source.organizeImports": "explicit"
         }
     },
-    "dotrush.roslyn.projectOrSolutionFiles": []
+    "dotrush.roslyn.projectOrSolutionFiles": [
+        "c:\\Users\\nan\\DOTS Test\\DOTS Test.slnx"
+    ]
 }

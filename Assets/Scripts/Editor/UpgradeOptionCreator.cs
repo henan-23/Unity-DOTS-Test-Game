@@ -7,15 +7,15 @@ public static class UpgradeOptionCreator
     [MenuItem("Tools/Create Default Upgrade Options")]
     public static void CreateDefaultUpgradeOptions()
     {
-        string folderPath = "Assets/Resources/UpgradeOptions";
+        string folderPath = "Assets/Resources/SO/UpgradeOptions";
 
-        if (!AssetDatabase.IsValidFolder("Assets/Resources"))
+        if (
+            !AssetDatabase.IsValidFolder("Assets/Resources")
+            || !AssetDatabase.IsValidFolder(folderPath)
+        )
         {
-            AssetDatabase.CreateFolder("Assets", "Resources");
-        }
-        if (!AssetDatabase.IsValidFolder(folderPath))
-        {
-            AssetDatabase.CreateFolder("Assets/Resources", "UpgradeOptions");
+            Debug.Log("Assets/Resources/SO/UpgradeOptions Is Not Exist");
+            return;
         }
 
         // ===== 普通品质 (Common) =====
