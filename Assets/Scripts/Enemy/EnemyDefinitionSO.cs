@@ -62,6 +62,9 @@ public class EnemyDefinitionSO : ScriptableObject
     public float ProjectileSpeed = 8f;
     public float RangedAttackRange = 10f;
 
+    [Tooltip("远程敌人与玩家保持的理想距离（仅对追踪型非近战远程敌人生效）")]
+    public float KeepDistanceFromPlayer = 6f;
+
     [Tooltip("扇形展开角度（0-360度）")]
     [Range(0f, 360f)]
     public float RangedSpreadAngle = 30f;

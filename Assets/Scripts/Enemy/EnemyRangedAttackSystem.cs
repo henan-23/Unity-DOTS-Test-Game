@@ -21,6 +21,9 @@ public partial struct EnemyRangedAttackSystem : ISystem
     [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
+        // EnemyAttackJob 也会写 EnemyCooldownExpirationTimeStep，必须等它完成
+        state.Dependency.Complete();
+
         var elapsedTime = SystemAPI.Time.ElapsedTime;
         var ecbSystem =
             SystemAPI.GetSingleton<BeginInitializationEntityCommandBufferSystem.Singleton>();
@@ -29,20 +32,22 @@ public partial struct EnemyRangedAttackSystem : ISystem
         var playerEntity = SystemAPI.GetSingletonEntity<PlayerTag>();
         var playerPosition = SystemAPI.GetComponent<LocalTransform>(playerEntity).Position;
 
+        // 获取冷却组件查找表（非只读，因为需要修改）
+        var cooldownLookup = SystemAPI.GetComponentLookup<EnemyCooldownExpirationTimeStep>(false);
+
         foreach (
-            var (transform, defRef, projectilePrefab, cooldown, cooldownEnabled) in SystemAPI
+            var (transform, defRef, projectilePrefab, entity) in SystemAPI
                 .Query<
                     RefRO<LocalTransform>,
                     RefRO<EnemyDefinitionReference>,
-                    RefRO<RangedProjectilePrefab>,
-                    RefRW<EnemyCooldownExpirationTimeStep>,
-                    EnabledRefRW<EnemyCooldownExpirationTimeStep>
+                    RefRO<RangedProjectilePrefab>
                 >()
                 .WithAll<EnemyTag, RangedAttackTag>()
+                .WithEntityAccess()
         )
         {
-            // 冷却中则跳过
-            if (cooldownEnabled.ValueRO)
+            // 如果冷却组件启用，说明处于冷却中，跳过
+            if (cooldownLookup.IsComponentEnabled(entity))
                 continue;
 
             ref var def = ref defRef.ValueRO.Value.Value;
@@ -76,26 +81,24 @@ public partial struct EnemyRangedAttackSystem : ISystem
                     LocalTransform.FromPositionRotation(enemyPos, spawnRotation)
                 );
 
-                // 设置子弹数据（复用 BulletHitData 组件）
+                // 设置敌人子弹数据
                 ecb.SetComponent(
                     projectile,
-                    new BulletHitData
+                    new EnemyBulletData
                     {
                         MoveSpeed = def.ProjectileSpeed,
                         AttackDamage = def.AttackDamage,
-                        PierceRemaining = 0,
-                        PierceCount = 0,
-                        SplitCount = 0,
-                        IsSplitBullet = false,
-                        BulletSpawnTime = elapsedTime,
-                        BulletMaxExistTime = 8f,
+                        SpawnTime = elapsedTime,
+                        MaxExistTime = 6f,
                     }
                 );
+                ecb.SetComponentEnabled<DestroyEntityFlag>(projectile, false);
             }
 
-            // 进入冷却
+            // 进入冷却：设置冷却时间并启用组件
+            var cooldown = cooldownLookup.GetRefRW(entity);
             cooldown.ValueRW.Value = elapsedTime + def.AttackCooldown;
-            cooldownEnabled.ValueRW = true;
+            cooldownLookup.SetComponentEnabled(entity, true);
         }
     }
 }

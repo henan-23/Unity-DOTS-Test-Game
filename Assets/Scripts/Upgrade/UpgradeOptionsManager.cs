@@ -45,7 +45,9 @@ public class UpgradeOptionsManager : MonoBehaviour
         optionsByRarity.Clear();
 
         var loadedOptions = Resources.LoadAll<UpgradeOptionSO>("SO/UpgradeOptions");
+        var loadedOptions2 = Resources.LoadAll<UpgradeOptionSO>("SO/MyUpgradeOptions");
         allUpgradeOptions.AddRange(loadedOptions);
+        allUpgradeOptions.AddRange(loadedOptions2);
 
         // 按稀有度分类
         foreach (UpgradeRarity rarity in Enum.GetValues(typeof(UpgradeRarity)))

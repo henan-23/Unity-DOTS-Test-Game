@@ -83,15 +83,17 @@ public class EnemySpawnerAuthoring : MonoBehaviour
                     continue;
                 }
 
-                spawnBuffer.Add(new EnemySpawnEntry
-                {
-                    EnemyPrefab = GetEntity(def.EnemyPrefab, TransformUsageFlags.Dynamic),
-                    BaseSpawnInterval = def.BaseSpawnInterval,
-                    MinSpawnInterval = def.MinSpawnInterval,
-                    IntervalDecreaseRate = def.IntervalDecreaseRate,
-                    CurrentInterval = def.BaseSpawnInterval,
-                    SpawnTimer = 0f,
-                });
+                spawnBuffer.Add(
+                    new EnemySpawnEntry
+                    {
+                        EnemyPrefab = GetEntity(def.EnemyPrefab, TransformUsageFlags.Dynamic),
+                        BaseSpawnInterval = def.BaseSpawnInterval,
+                        MinSpawnInterval = def.MinSpawnInterval,
+                        IntervalDecreaseRate = def.IntervalDecreaseRate,
+                        CurrentInterval = def.BaseSpawnInterval,
+                        SpawnTimer = 0f,
+                    }
+                );
             }
 
             // 掉落预制体注册表，按 DropType 索引存储
@@ -105,7 +107,8 @@ public class EnemySpawnerAuthoring : MonoBehaviour
             {
                 foreach (var config in authoring.DropPrefabs)
                 {
-                    if (config.Prefab == null) continue;
+                    if (config.Prefab == null)
+                        continue;
                     int idx = (int)config.Type;
                     if (idx >= 0 && idx < dropTypeCount)
                     {

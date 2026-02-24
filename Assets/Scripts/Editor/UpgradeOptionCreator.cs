@@ -59,6 +59,26 @@ public static class UpgradeOptionCreator
             10f,
             false
         );
+        CreateOption(
+            folderPath,
+            "Common_BulletSplit_1",
+            "子弹分裂+1",
+            "子弹分裂数量+1",
+            UpgradeType.BulletSplit,
+            UpgradeRarity.Common,
+            1f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Common_BulletPierce_1",
+            "子弹穿透+1",
+            "子弹穿透数量+1",
+            UpgradeType.BulletPierce,
+            UpgradeRarity.Common,
+            1f,
+            false
+        );
 
         // ===== 优秀品质 (Uncommon) =====
         CreateOption(
@@ -99,6 +119,26 @@ public static class UpgradeOptionCreator
             UpgradeType.MaxHealth,
             UpgradeRarity.Uncommon,
             25f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Uncommon_BulletSplit_1",
+            "子弹分裂+1",
+            "子弹分裂数量+1",
+            UpgradeType.BulletSplit,
+            UpgradeRarity.Uncommon,
+            1f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Uncommon_BulletPierce_2",
+            "子弹穿透+2",
+            "子弹穿透数量+2",
+            UpgradeType.BulletPierce,
+            UpgradeRarity.Uncommon,
+            2f,
             false
         );
 
@@ -143,6 +183,26 @@ public static class UpgradeOptionCreator
             50f,
             false
         );
+        CreateOption(
+            folderPath,
+            "Rare_BulletSplit_2",
+            "子弹分裂+2",
+            "子弹分裂数量+2",
+            UpgradeType.BulletSplit,
+            UpgradeRarity.Rare,
+            2f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Rare_BulletPierce_3",
+            "子弹穿透+3",
+            "子弹穿透数量+3",
+            UpgradeType.BulletPierce,
+            UpgradeRarity.Rare,
+            3f,
+            false
+        );
 
         // ===== 史诗品质 (Epic) =====
         CreateOption(
@@ -183,6 +243,26 @@ public static class UpgradeOptionCreator
             UpgradeType.MaxHealth,
             UpgradeRarity.Epic,
             100f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Epic_BulletSplit_3",
+            "子弹分裂+3",
+            "子弹分裂数量+3",
+            UpgradeType.BulletSplit,
+            UpgradeRarity.Epic,
+            3f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Epic_BulletPierce_5",
+            "子弹穿透+5",
+            "子弹穿透数量+5",
+            UpgradeType.BulletPierce,
+            UpgradeRarity.Epic,
+            5f,
             false
         );
 
@@ -227,6 +307,33 @@ public static class UpgradeOptionCreator
             200f,
             false
         );
+        CreateOption(
+            folderPath,
+            "Legendary_BulletSplit_5",
+            "子弹分裂+5",
+            "子弹分裂数量+5",
+            UpgradeType.BulletSplit,
+            UpgradeRarity.Legendary,
+            5f,
+            false
+        );
+        CreateOption(
+            folderPath,
+            "Legendary_BulletPierce_10",
+            "子弹穿透+10",
+            "子弹穿透数量+10",
+            UpgradeType.BulletPierce,
+            UpgradeRarity.Legendary,
+            10f,
+            false
+        );
+
+        // ===== 每秒回血 (HealthRegen) =====
+        CreateOption(folderPath, "Common_HealthRegen_1", "回血+1/秒", "每秒恢复1点生命", UpgradeType.HealthRegen, UpgradeRarity.Common, 1f, false);
+        CreateOption(folderPath, "Uncommon_HealthRegen_2", "回血+2/秒", "每秒恢复2点生命", UpgradeType.HealthRegen, UpgradeRarity.Uncommon, 2f, false);
+        CreateOption(folderPath, "Rare_HealthRegen_4", "回血+4/秒", "每秒恢复4点生命", UpgradeType.HealthRegen, UpgradeRarity.Rare, 4f, false);
+        CreateOption(folderPath, "Epic_HealthRegen_8", "回血+8/秒", "每秒恢复8点生命", UpgradeType.HealthRegen, UpgradeRarity.Epic, 8f, false);
+        CreateOption(folderPath, "Legendary_HealthRegen_15", "回血+15/秒", "每秒恢复15点生命", UpgradeType.HealthRegen, UpgradeRarity.Legendary, 15f, false);
 
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
@@ -246,14 +353,15 @@ public static class UpgradeOptionCreator
     )
     {
         string path = $"{folderPath}/{fileName}.asset";
+        UpgradeOptionSO option = AssetDatabase.LoadAssetAtPath<UpgradeOptionSO>(path);
+        bool isNew = false;
 
-        if (AssetDatabase.LoadAssetAtPath<UpgradeOptionSO>(path) != null)
+        if (option == null)
         {
-            Debug.Log($"跳过已存在的: {fileName}");
-            return;
+            option = ScriptableObject.CreateInstance<UpgradeOptionSO>();
+            isNew = true;
         }
 
-        var option = ScriptableObject.CreateInstance<UpgradeOptionSO>();
         option.upgradeName = name;
         option.description = desc;
         option.upgradeType = type;
@@ -261,7 +369,15 @@ public static class UpgradeOptionCreator
         option.value = value;
         option.isPercentage = isPercentage;
 
-        AssetDatabase.CreateAsset(option, path);
-        Debug.Log($"已创建: {fileName} ({rarity})");
+        if (isNew)
+        {
+            AssetDatabase.CreateAsset(option, path);
+            Debug.Log($"已创建: {fileName} ({rarity})");
+        }
+        else
+        {
+            EditorUtility.SetDirty(option);
+            Debug.Log($"已更新: {fileName} ({rarity})");
+        }
     }
 }

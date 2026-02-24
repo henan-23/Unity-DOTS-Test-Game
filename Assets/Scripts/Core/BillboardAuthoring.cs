@@ -1,3 +1,4 @@
+using Unity.Burst;
 using Unity.Entities;
 using Unity.Mathematics;
 using Unity.Transforms;
@@ -19,6 +20,7 @@ public class BillboardAuthoring : MonoBehaviour
 
 /// <summary>
 /// 让带有 BillboardTag 的实体始终面向摄像机
+/// 主线程只读取摄像机位置，旋转计算由 Burst Job 并行执行
 /// </summary>
 [UpdateInGroup(typeof(PresentationSystemGroup))]
 public partial struct BillboardSystem : ISystem
@@ -28,7 +30,6 @@ public partial struct BillboardSystem : ISystem
         state.RequireForUpdate<BillboardTag>();
     }
 
-    // 访问了 Camera.main（托管对象），不能用 BurstCompile
     public void OnUpdate(ref SystemState state)
     {
         var camera = Camera.main;
@@ -37,20 +38,23 @@ public partial struct BillboardSystem : ISystem
 
         var cameraPos = (float3)camera.transform.position;
 
-        foreach (var transform in SystemAPI.Query<RefRW<LocalTransform>>().WithAll<BillboardTag>())
-        {
-            var pos = transform.ValueRO.Position;
-            var scale = transform.ValueRO.Scale;
+        new BillboardJob { CameraPos = cameraPos }.ScheduleParallel();
+    }
+}
 
-            // 轴向 Billboard：只绕 Y 轴旋转，Quad 保持竖直
-            var direction = cameraPos - pos;
-            direction.y = 0;
-            if (math.lengthsq(direction) < 0.001f)
-                continue;
-            direction = math.normalize(direction);
+[BurstCompile]
+[WithAll(typeof(BillboardTag))]
+public partial struct BillboardJob : IJobEntity
+{
+    public float3 CameraPos;
 
-            var rotation = quaternion.LookRotationSafe(direction, math.up());
-            transform.ValueRW = LocalTransform.FromPositionRotationScale(pos, rotation, scale);
-        }
+    void Execute(ref LocalTransform transform)
+    {
+        var dir = CameraPos - transform.Position;
+        dir.y = 0;
+        if (math.lengthsq(dir) < 0.001f) return;
+
+        var rotation = quaternion.LookRotationSafe(math.normalize(dir), math.up());
+        transform = LocalTransform.FromPositionRotationScale(transform.Position, rotation, transform.Scale);
     }
 }

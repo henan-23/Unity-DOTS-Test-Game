@@ -62,6 +62,7 @@ public partial struct MoveBulletHitSystem : ISystem
         {
             DeltaTime = SystemAPI.Time.DeltaTime,
             ElapsedTime = SystemAPI.Time.ElapsedTime,
+            DestroyFlagLookup = SystemAPI.GetComponentLookup<DestroyEntityFlag>(),
         };
         state.Dependency = job.ScheduleParallel(state.Dependency);
     }
@@ -73,19 +74,18 @@ public partial struct MoveBulletJob : IJobEntity
     public float DeltaTime;
     public double ElapsedTime;
 
-    // EnabledRefRW 会匹配所有持有该组件的实体（无论启用/禁用状态）
-    void Execute(
-        ref LocalTransform transform,
-        in BulletHitData bulletData,
-        EnabledRefRW<DestroyEntityFlag> destroyFlag
-    )
+    // DestroyEntityFlag 在 Baker 中默认 Disabled，放在查询参数里会导致匹配不到子弹，
+    // 所以用 ComponentLookup 来处理超时销毁
+    [NativeDisableParallelForRestriction]
+    public ComponentLookup<DestroyEntityFlag> DestroyFlagLookup;
+
+    void Execute(Entity entity, ref LocalTransform transform, in BulletHitData bulletData)
     {
         transform.Position += transform.Forward() * bulletData.MoveSpeed * DeltaTime;
 
-        // 超时销毁
         if (bulletData.BulletMaxExistTime + bulletData.BulletSpawnTime < ElapsedTime)
         {
-            destroyFlag.ValueRW = true;
+            DestroyFlagLookup.SetComponentEnabled(entity, true);
         }
     }
 }

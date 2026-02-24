@@ -95,13 +95,16 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
     <Compile Include="Assets\Scripts\Upgrade\UpgradeOptionsManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerAttackSystem.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemySpawnerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
     <Compile Include="Assets\Scripts\Core\DestroyEntitySystem.cs" />
     <Compile Include="Assets\Scripts\Core\CameraTargetBridge.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerHealthRegenSystem.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMPro_InstructionOverlay.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
+    <Compile Include="Assets\Scripts\Combat\EnemyBulletAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Scripts\Test\MemoryBenchmark.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
@@ -116,6 +119,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ShaderPropAnimator.cs" />
     <Compile Include="Assets\Scripts\Combat\ExpBallAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\PauseGameUI.cs" />
+    <Compile Include="Assets\Scripts\UI\DamageNumberManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerAuthoring.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
@@ -141,7 +145,9 @@
     <Compile Include="Assets\Scripts\Upgrade\UpgradeOptionSO.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerUISystem.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyDefinitionSO.cs" />
+    <Compile Include="Assets\Scripts\Combat\DamageEventSystem.cs" />
     <Compile Include="Assets\Scripts\UI\UIEventDataAuthoring.cs" />
     <Compile Include="Assets\Scripts\UI\MainMenuUI.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyPatrolSystem.cs" />
@@ -159,6 +165,7 @@
     <Compile Include="Assets\Scripts\Enemy\EnemyBehaviorTags.cs" />
     <Compile Include="Assets\Scripts\Test\MovementJobTest.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
+    <Compile Include="Assets\Scripts\Player\PlayerHealthBarBridge.cs" />
     <Compile Include="Assets\Scripts\Test\MoveSpeedAuthoring.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -821,6 +828,10 @@
       <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="DemiLib">
+      <HintPath>Assets\Plugins\Demigiant\DemiLib\Core\DemiLib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Microsoft.CodeAnalysis.CSharp.Workspaces">
       <HintPath>Assets\Packages\Microsoft.CodeAnalysis.CSharp.Workspaces.5.0.0\lib\netstandard2.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll</HintPath>
       <Private>False</Private>
@@ -839,6 +850,10 @@
     </Reference>
     <Reference Include="System.IO.Hashing">
       <HintPath>Library\PackageCache\com.unity.collections@14e905e9bd30\Unity.Collections.Tests\System.IO.Hashing\System.IO.Hashing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>Assets\Plugins\Demigiant\DOTween\DOTween.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="System.Text.Encoding.CodePages">
@@ -863,6 +878,10 @@
     </Reference>
     <Reference Include="System.Composition.AttributedModel">
       <HintPath>Assets\Packages\System.Composition.AttributedModel.9.0.0\lib\netstandard2.0\System.Composition.AttributedModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTweenPro">
+      <HintPath>Assets\Plugins\Demigiant\DOTweenPro\DOTweenPro.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Microsoft.CodeAnalysis">
@@ -1451,6 +1470,7 @@
     <ProjectReference Include="Unity.Numerics.Linear.Sparse.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.csproj" />
     <ProjectReference Include="Unity.VisualScripting.Flow.csproj" />
+    <ProjectReference Include="DOTweenPro.Scripts.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Universal.2D.Runtime.csproj" />
     <ProjectReference Include="Unity.Numerics.Linear.Solvers.Lowlevel.csproj" />
     <ProjectReference Include="Unity.InputSystem.ForUI.csproj" />
@@ -1482,6 +1502,7 @@
     <ProjectReference Include="Unity.AI.Navigation.Editor.csproj" />
     <ProjectReference Include="Unity.Mathematics.csproj" />
     <ProjectReference Include="Unity.RenderPipelines.Core.Editor.csproj" />
+    <ProjectReference Include="DOTween.Modules.csproj" />
     <ProjectReference Include="Unity.TextMeshPro.Editor.csproj" />
     <ProjectReference Include="Unity.Burst.Editor.csproj" />
     <ProjectReference Include="Unity.Entities.Hybrid.HybridComponents.csproj" />

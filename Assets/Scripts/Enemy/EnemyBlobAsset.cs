@@ -19,6 +19,7 @@ public struct EnemyDefinitionBlob
     // 远程攻击
     public float ProjectileSpeed;
     public float RangedAttackRangeSq;
+    public float KeepDistanceSq;
     public float RangedSpreadAngle; // 弧度
     public int RangedBulletCount;
 

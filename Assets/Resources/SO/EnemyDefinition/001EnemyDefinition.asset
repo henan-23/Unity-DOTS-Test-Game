@@ -18,7 +18,7 @@ MonoBehaviour:
   AttackDamage: 10
   AttackCooldown: 1
   AttackDistance: 0.68
-  SeparationRadius: 0.76
+  SeparationRadius: 1.4
   SeparationWeight: 2
   DropTable:
   - Type: 0

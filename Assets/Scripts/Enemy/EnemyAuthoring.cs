@@ -4,6 +4,9 @@ using Unity.Entities;
 using Unity.Mathematics;
 using Unity.Transforms;
 using UnityEngine;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public struct EnemyTag : IComponentData { }
 
@@ -67,6 +70,7 @@ public class EnemyAuthoring : MonoBehaviour
             // 远程攻击参数
             blobData.ProjectileSpeed = def.ProjectileSpeed;
             blobData.RangedAttackRangeSq = def.RangedAttackRange * def.RangedAttackRange;
+            blobData.KeepDistanceSq = def.KeepDistanceFromPlayer * def.KeepDistanceFromPlayer;
             blobData.RangedSpreadAngle = math.radians(def.RangedSpreadAngle);
             blobData.RangedBulletCount = def.RangedBulletCount;
 
@@ -159,23 +163,25 @@ public class EnemyAuthoring : MonoBehaviour
         if (Definition == null)
             return;
 
-        Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(transform.position, Definition.AttackDistance);
+#if UNITY_EDITOR
+        Handles.color = Color.red;
+        Handles.DrawWireDisc(transform.position, Vector3.up, Definition.AttackDistance);
 
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, Definition.SeparationRadius);
+        Handles.color = Color.yellow;
+        Handles.DrawWireDisc(transform.position, Vector3.up, Definition.SeparationRadius);
 
         if (Definition.RangedAttack)
         {
-            Gizmos.color = Color.cyan;
-            Gizmos.DrawWireSphere(transform.position, Definition.RangedAttackRange);
+            Handles.color = Color.cyan;
+            Handles.DrawWireDisc(transform.position, Vector3.up, Definition.RangedAttackRange);
         }
 
         if (Definition.Patrol)
         {
-            Gizmos.color = Color.green;
-            Gizmos.DrawWireSphere(transform.position, Definition.PatrolRadius);
+            Handles.color = Color.green;
+            Handles.DrawWireDisc(transform.position, Vector3.up, Definition.PatrolRadius);
         }
+#endif
     }
 }
 
@@ -187,7 +193,7 @@ public partial struct EnemyMoveToPlayerSystem : ISystem
 
     // 网格边长，必须 >= 所有敌人中最大的 SeparationRadius
     // 这样查 3×3 邻居格子就能覆盖分离半径内的所有敌人
-    private const float CellSize = 1f;
+    private const float CellSize = 3f;
 
     public void OnCreate(ref SystemState state)
     {
@@ -236,6 +242,8 @@ public partial struct EnemyMoveToPlayerSystem : ISystem
             SpatialHashMap = _spatialHashMap,
             CellSize = CellSize,
             DeltaTime = deltaTime,
+            RangedAttackTagLookup = SystemAPI.GetComponentLookup<RangedAttackTag>(true),
+            MeleeAttackTagLookup = SystemAPI.GetComponentLookup<MeleeAttackTag>(true),
         }.ScheduleParallel(state.Dependency);
     }
 }
@@ -253,6 +261,12 @@ public partial struct EnemyMoveToPlayerJob : IJobEntity
     public float CellSize;
     public float DeltaTime;
 
+    [ReadOnly]
+    public ComponentLookup<RangedAttackTag> RangedAttackTagLookup;
+
+    [ReadOnly]
+    public ComponentLookup<MeleeAttackTag> MeleeAttackTagLookup;
+
     private void Execute(
         Entity entity,
         ref CharacterMoveDirection direction,
@@ -262,23 +276,42 @@ public partial struct EnemyMoveToPlayerJob : IJobEntity
     {
         ref var def = ref defRef.Value.Value;
         var vectorToPlayer = PlayerPosition - transform.Position.xz;
+        var distSqToPlayer = math.lengthsq(vectorToPlayer);
         var targetDirection = math.normalizesafe(vectorToPlayer);
         var separationVector = float3.zero;
+
+        // 纯远程敌人（有 RangedAttackTag，无 MeleeAttackTag）需要保持距离
+        bool isRangedOnly =
+            RangedAttackTagLookup.HasComponent(entity)
+            && !MeleeAttackTagLookup.HasComponent(entity);
+
+        if (isRangedOnly && def.KeepDistanceSq > 0f)
+        {
+            // 80% 理想距离以内：后退
+            float innerThresholdSq = def.KeepDistanceSq * 0.64f;
+            if (distSqToPlayer < innerThresholdSq)
+            {
+                targetDirection = -targetDirection;
+            }
+            // 处于理想距离附近（80%-100%）：停下
+            else if (distSqToPlayer < def.KeepDistanceSq)
+            {
+                targetDirection = float2.zero;
+            }
+            // 超出理想距离：正常靠近（targetDirection 保持不变）
+        }
 
         // 计算当前实体所在的网格坐标
         var cell = SpatialHash.GetCell(transform.Position, CellSize);
         var separationRadiusSq = def.SeparationRadius * def.SeparationRadius;
 
         // 遍历周围 3×3 = 9 个网格，查找邻居
-        // 为什么是 3×3？因为 CellSize >= SeparationRadius，
-        // 分离半径内的邻居最多跨越相邻一个格子
         for (int dx = -1; dx <= 1; dx++)
         {
             for (int dz = -1; dz <= 1; dz++)
             {
                 var neighborHash = SpatialHash.Hash(cell.x + dx, cell.y + dz);
 
-                // 遍历该格子中的所有条目（链表结构）
                 if (!SpatialHashMap.TryGetFirstValue(neighborHash, out var entry, out var iterator))
                     continue;
 
@@ -290,11 +323,9 @@ public partial struct EnemyMoveToPlayerJob : IJobEntity
                     var dirFromNeighbor = transform.Position - entry.Position;
                     var distSq = math.lengthsq(dirFromNeighbor);
 
-                    // 在分离半径内才施加推力
                     if (distSq > float.Epsilon && distSq < separationRadiusSq)
                     {
                         float distance = math.sqrt(distSq);
-                        // 越近推力越大（线性衰减：距离为 0 时力度最大，等于半径时为 0）
                         float strength =
                             def.SeparationWeight * (1.0f - distance / def.SeparationRadius);
                         separationVector += math.normalizesafe(dirFromNeighbor) * strength;

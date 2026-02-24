@@ -266,8 +266,8 @@
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\TestRun\TestRunCanceledException.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\Api\TestMode.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\TestRunner\Utils\EditorAssemblyWrapper.cs" />
-    <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\GUI\IGuiHelper.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\TestRun\Tasks\Events\UpdateTestProgressTask.cs" />
+    <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\GUI\IGuiHelper.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\GUI\TestAssets\TestScriptAssetMenuItems.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\CommandLineTest\ExecutionSettings.cs" />
     <Compile Include="Library\PackageCache\com.unity.test-framework@24afccc4ed24\UnityEditor.TestRunner\TestRun\Tasks\FilterTestTreeTask.cs" />
