@@ -29,9 +29,7 @@ public class EnemyBulletAuthoring : MonoBehaviour
     }
 }
 
-/// <summary>
-/// 敌人子弹移动 + 超时销毁
-/// </summary>
+/// 敌人射的子弹：移动 + 超时销毁
 [BurstCompile]
 public partial struct MoveEnemyBulletSystem : ISystem
 {
@@ -68,9 +66,7 @@ public partial struct MoveEnemyBulletJob : IJobEntity
     }
 }
 
-/// <summary>
-/// 敌人子弹碰撞检测：只对玩家造成伤害
-/// </summary>
+/// 敌人子弹打中检测（只管找玩家，打中了也就是给我扣血）
 [UpdateInGroup(typeof(PhysicsSystemGroup))]
 [UpdateAfter(typeof(PhysicsSimulationGroup))]
 [UpdateBefore(typeof(AfterPhysicsSystemGroup))]
@@ -142,7 +138,7 @@ public partial struct EnemyBulletHitJob : ITriggerEventsJob
         var damageBuffer = DamageBufferLookup[playerEntity];
         damageBuffer.Add(new DamageThisFrame { Value = bulletData.AttackDamage });
 
-        // 命中后销毁子弹
+        // 既然打中了那就赶紧把子弹销毁掉
         DestroyFlagLookup.SetComponentEnabled(bulletEntity, true);
     }
 }

@@ -117,7 +117,7 @@ public partial struct ExpBallAttractSystem : ISystem
         var elapsedTime = SystemAPI.Time.ElapsedTime;
         var deltaTime = SystemAPI.Time.DeltaTime;
 
-        // 检查吸引状态是否过期（只有1个玩家，主线程处理即可）
+        // 一个玩家，主线程跑
         float3 playerPosition = float3.zero;
         float attractSpeed = 0f;
         bool isActive = false;
@@ -141,7 +141,7 @@ public partial struct ExpBallAttractSystem : ISystem
         if (!isActive)
             return;
 
-        // 并行移动所有经验球朝玩家方向
+        // 移动所有经验球朝玩家方向
         state.Dependency = new MoveExpBallsTowardPlayerJob
         {
             PlayerPosition = playerPosition,

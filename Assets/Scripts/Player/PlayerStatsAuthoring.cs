@@ -5,8 +5,7 @@ using UnityEngine;
 
 #region Components
 
-/// 单条属性升级记录，存储在 DynamicBuffer 中
-/// 每次升级选择后追加一条，用于重建 PlayerStatsCache
+// 存单条属性升级记录的。每次选完升级往里塞一条，用来重建 PlayerStatsCache
 [InternalBufferCapacity(8)]
 public struct PlayerStatEntry : IBufferElementData
 {
@@ -15,8 +14,7 @@ public struct PlayerStatEntry : IBufferElementData
     public bool IsPercentage;
 }
 
-/// 高频访问的缓存属性（从 PlayerStatEntry buffer 汇总计算）
-/// 每帧运行的 System 从这里读取，保证零额外开销
+// 缓存属性，直接从 PlayerStatEntry 算出来。每帧跑的 System 直接读这个，省得每次现算
 public struct PlayerStatsCache : IComponentData
 {
     public float AttackDamageMultiplier; // 攻击力倍率
@@ -27,10 +25,10 @@ public struct PlayerStatsCache : IComponentData
     public int BulletSplitCount; //子弹分裂数量
     public float HealthRegenPerSecond; //每秒回血量
     public float HealthRegenAccumulator; // 回血浮点数累加器，积满1才实际回血
-    // 新增升级缓存字段加在这里
+    // 有新升级字段就往这塞
 }
 
-/// 存储玩家基础移速，用于移速升级的全量重算
+/// 记一下老底子移速，算移速升级时用得着
 public struct PlayerBaseMoveSpeed : IComponentData
 {
     public float Value;
@@ -64,7 +62,7 @@ public struct SelectedUpgrade : IComponentData
 
 #region Systems
 
-/// 检测玩家是否达到升级条件
+/// 看看我是不是该升级了
 [BurstCompile]
 public partial struct PlayerLevelUpCheckSystem : ISystem
 {
@@ -105,14 +103,14 @@ public partial struct PlayerLevelUpCheckSystem : ISystem
     }
 }
 
-/// 应用玩家选择的升级，数据驱动，无需为新升级类型修改此 System
+/// 把选的升级应用上，全走数据，以后加新类型别瞎改这里
 [BurstCompile]
 public partial struct ApplyPlayerUpgradeSystem : ISystem
 {
     [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
-        // 用两次 Query（每次 <=7 个类型参数）避免 SystemAPI.Query 的类型参数上限
+        // 这里分两次排查（每次 <=7 个），要不然 SystemAPI.Query 撑不住那么多泛型参数
         foreach (
             var (
                 statsCache,
@@ -135,7 +133,7 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
                 .WithEntityAccess()
         )
         {
-            // 记录本次升级到 Buffer
+            // 把这次升级记本子上（Buffer）
             buffer.Add(
                 new PlayerStatEntry
                 {
@@ -163,8 +161,7 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
         }
     }
 
-    /// 遍历所有升级记录，重新计算缓存值
-    /// 仅在升级时调用一次，不影响每帧性能
+    // 过一遍所有升级记录重新算数值，只有升级时算一次，平时不占性能
     private static void RebuildStatsCache(
         DynamicBuffer<PlayerStatEntry> buffer,
         ref PlayerStatsCache cache,
@@ -176,7 +173,7 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
     {
         int oldMaxHealthBonus = cache.MaxHealthBonus;
 
-        // 重置为基础值
+        // 先全部清零/重置
         cache.AttackDamageMultiplier = 1f;
         cache.AttackSpeedMultiplier = 1f;
         cache.MoveSpeedMultiplier = 1f;
@@ -184,9 +181,9 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
         cache.BulletPierceCount = 0;
         cache.BulletSplitCount = 0;
         cache.HealthRegenPerSecond = 0f;
-        // 新增升级缓存字段的重置加在这里
+        // 新字段记得在这重置
 
-        // 累加所有升级记录
+        // 把所有升级账单算一算
         for (int i = 0; i < buffer.Length; i++)
         {
             var entry = buffer[i];
@@ -213,14 +210,14 @@ public partial struct ApplyPlayerUpgradeSystem : ISystem
                 case UpgradeType.HealthRegen:
                     cache.HealthRegenPerSecond += entry.Value;
                     break;
-                    // 新增升级类型的累加 case 加在这里
+                    // 加新类型在这写 case
             }
         }
 
-        // 用基础移速 × 倍率算出实际移速
+        // 基础移速 × 倍率 = 实际移速
         moveSpeed.Value = baseMoveSpeed.Value * cache.MoveSpeedMultiplier;
 
-        // 最大生命的增量处理
+        // 算一下血上限变了多少，顺便把现在的血量也补点
         int healthDelta = cache.MaxHealthBonus - oldMaxHealthBonus;
         if (healthDelta != 0)
         {

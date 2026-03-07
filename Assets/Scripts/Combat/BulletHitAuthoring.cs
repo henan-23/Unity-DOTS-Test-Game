@@ -49,9 +49,7 @@ public class BulletHitAuthoring : MonoBehaviour
     }
 }
 
-/// <summary>
-/// 移动子弹的系统
-/// </summary>
+/// 控制我打出去的子弹移动
 [BurstCompile]
 public partial struct MoveBulletHitSystem : ISystem
 {
@@ -74,8 +72,8 @@ public partial struct MoveBulletJob : IJobEntity
     public float DeltaTime;
     public double ElapsedTime;
 
-    // DestroyEntityFlag 在 Baker 中默认 Disabled，放在查询参数里会导致匹配不到子弹，
-    // 所以用 ComponentLookup 来处理超时销毁
+    // DestroyEntityFlag 在 Baker 里默认是关的，如果直接加进查询参数里就找不到活着的子弹了
+    // 所以只能老老实实用 ComponentLookup 去改它的状态来做超时销毁
     [NativeDisableParallelForRestriction]
     public ComponentLookup<DestroyEntityFlag> DestroyFlagLookup;
 
