@@ -1,5 +1,9 @@
 # 🎮 DOTS Survivor — High-Performance Bullet Hell Survivor
 
+<p align="center">
+  <img src="Assets/Resources/Image/2026-03-07221504-ezgif.com-video-to-gif-converter.gif" alt="Gameplay" width="600"/>
+</p>
+
 A high-performance survivor-style bullet hell game built entirely with **Unity DOTS (Data-Oriented Technology Stack)** — ECS architecture, Burst Compiler, and the Job System. Designed to handle **10,000+ entities on screen** while maintaining stable 150+ FPS.
 
 Inspired by *Vampire Survivors*, this project demonstrates how to build a complete game loop using pure ECS: player input, combat, enemy AI, loot drops, leveling, and UI — all within the DOTS paradigm.
