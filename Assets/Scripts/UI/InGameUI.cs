@@ -21,6 +21,9 @@ public class InGameUI : MonoBehaviour
     private float _fpsTimer;
     private int _frameCount;
 
+    [Header("暂停按钮（移动端和 PC 端通用）")]
+    [SerializeField] private Button pauseButton;
+
     // 缓存上次的值，只在变化时更新文本
     private int _lastLevel = -1;
     private int _lastEnemyCount = -1;
@@ -36,10 +39,22 @@ public class InGameUI : MonoBehaviour
         expSlider.value = 0;
         UpdateLevelText(1);
         UpdateEnemyCount(0);
+
+        // 暂停按钮绑定
+        if (pauseButton != null)
+        {
+            pauseButton.onClick.AddListener(OnPauseClicked);
+        }
     }
 
     void Update()
     {
+        // PC 端保留 Escape 键暂停（使用新输入系统 API 避免依赖旧输入系统）
+        if (UnityEngine.InputSystem.Keyboard.current != null && UnityEngine.InputSystem.Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            OnPauseClicked();
+        }
+
         if (fpsText != null)
         {
             _frameCount++;
@@ -57,6 +72,12 @@ public class InGameUI : MonoBehaviour
                 _fpsTimer = 0;
             }
         }
+    }
+
+    /// 暂停按钮点击回调（移动端按钮 + PC 端 Escape 键共用）
+    private void OnPauseClicked()
+    {
+        GameUIController.Instance?.ShowPauseGameUI();
     }
 
     public void UpdateExpBallSlider(int expBallCollected, int NextLevelNeedExpBallValue)

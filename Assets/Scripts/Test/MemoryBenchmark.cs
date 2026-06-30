@@ -10,8 +10,8 @@ public class MemoryBenchmark : MonoBehaviour
 
     void Update()
     {
-        // 按下空格键开始测试
-        if (Input.GetKeyDown(KeyCode.Space))
+        // 按下空格键开始测试（使用新输入系统 API 避免依赖旧输入系统）
+        if (UnityEngine.InputSystem.Keyboard.current != null && UnityEngine.InputSystem.Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             UnityEngine.Debug.Log("开始测试...");
             RunManagedTest();

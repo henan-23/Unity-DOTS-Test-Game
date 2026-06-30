@@ -67,6 +67,7 @@ public partial struct UpdateCameraFollowTargetSystem : ISystem
 public class CameraTargetBridge : MonoBehaviour
 {
     private EntityManager _entityManager;
+    private EntityQuery _cameraQuery;
     private bool _worldReady;
 
     void LateUpdate()
@@ -77,15 +78,16 @@ public class CameraTargetBridge : MonoBehaviour
                 return;
 
             _entityManager = World.DefaultGameObjectInjectionWorld.EntityManager;
+            // 初始化时创建一次 EntityQuery 并缓存，避免每帧重复创建
+            _cameraQuery = _entityManager.CreateEntityQuery(typeof(CameraFollowTarget));
             _worldReady = true;
         }
 
-        // 从单例读取玩家位置
-        var query = _entityManager.CreateEntityQuery(typeof(CameraFollowTarget));
-        if (query.CalculateEntityCount() == 0)
+        // 使用缓存的 query
+        if (_cameraQuery.CalculateEntityCount() == 0)
             return;
 
-        var target = query.GetSingleton<CameraFollowTarget>();
+        var target = _cameraQuery.GetSingleton<CameraFollowTarget>();
         if (target.IsValid)
         {
             transform.position = target.Position;

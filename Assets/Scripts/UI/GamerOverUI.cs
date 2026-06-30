@@ -42,7 +42,8 @@ public class GameOverUI : MonoBehaviour
     private IEnumerator ShowGameOverAnimationCoroutine()
     {
         backgroundImage.CrossFadeAlpha(1f, 0.5f, false);
-        yield return new WaitForSeconds(0.5f);
+        // 使用 WaitForSecondsRealtime 确保在 TimeScale=0 时也能正常播放动画
+        yield return new WaitForSecondsRealtime(0.5f);
         finalText.CrossFadeAlpha(1f, 0.5f, false);
     }
 }

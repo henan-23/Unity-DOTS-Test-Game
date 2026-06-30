@@ -24,3 +24,5 @@ UserSettings/
 # æ¯”å¦‚ Assets æ–‡ä»¶å¤¹ä¸‹çš„æ‰€æœ‰ä¸œè¥¿éƒ½ä¿ç•™ï¼š
 !Assets/
 !Assets/**
+# Unity ÁÙÊ±¹¹½¨»º´æ
+.utmp/

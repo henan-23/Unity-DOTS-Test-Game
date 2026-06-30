@@ -127,7 +127,9 @@ public class LevelUpUI : MonoBehaviour
     {
         if (maxRefreshCount >= 0 && currentRefreshCount <= 0)
         {
+#if UNITY_EDITOR
             Debug.Log("刷新次数已用完");
+#endif
             return;
         }
 
@@ -259,7 +261,9 @@ public class LevelUpUI : MonoBehaviour
     /// 玩家选择升级
     private void OnUpgradeSelected(UpgradeOptionSO option)
     {
+#if UNITY_EDITOR
         Debug.Log($"选择升级: {option.upgradeName}");
+#endif
         ApplyUpgradeToPlayer(option);
         gameObject.SetActive(false);
     }

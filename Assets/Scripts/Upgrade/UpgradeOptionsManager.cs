@@ -60,12 +60,14 @@ public class UpgradeOptionsManager : MonoBehaviour
             optionsByRarity[option.rarity].Add(option);
         }
 
+#if UNITY_EDITOR
         Debug.Log($"已加载 {allUpgradeOptions.Count} 个升级选项");
         foreach (var kvp in optionsByRarity)
         {
             if (kvp.Value.Count > 0)
                 Debug.Log($"  - {kvp.Key}: {kvp.Value.Count}个");
         }
+#endif
     }
 
     /// 根据权重随机获取一个稀有度

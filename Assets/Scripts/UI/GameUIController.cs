@@ -16,13 +16,8 @@ public class GameUIController : MonoBehaviour
         inGameUI.transform.SetAsFirstSibling();
     }
 
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            ShowPauseGameUI();
-        }
-    }
+    // 暂停操作已改为由 InGameUI 上的暂停按钮触发，不再依赖键盘 Escape 键
+    // PC 端仍可通过键盘快捷键暂停，由 InGameUI 处理
 
     public void ShowGameOverUI()
     {
