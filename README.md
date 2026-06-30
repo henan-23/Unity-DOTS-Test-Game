@@ -94,32 +94,32 @@ All performance-critical systems use `[BurstCompile]` for near-native speed:
 - Burst package
 - Universal Render Pipeline (URP)
 
-## 📱 Android Build (安卓打包)
+## 📱 Android Build
 
-> ✅ 本项目已完成安卓平台适配，可以完美打包到 Android 设备运行。
+> ✅ This project is fully adapted for Android and can be built and deployed to Android devices seamlessly.
 
-切换到 **`feature/android-build`** 分支即可获取安卓构建所需的全部配置：
+Switch to the **`feature/android-build`** branch to get all configurations needed for Android builds:
 
 ```bash
 git checkout feature/android-build
 ```
 
-### 安卓分支包含的改动
+### What's Included in the Android Branch
 
-| 内容 | 说明 |
-|------|------|
-| 🎮 **虚拟摇杆** | 浮动式触屏摇杆，触摸时出现、拖动控制方向、抬起后隐藏 |
-| ⏸️ **移动端 UI** | 暂停按钮等移动端专用 UI 控件 |
-| 🔧 **Gradle 模板** | `baseProjectTemplate.gradle`、`settingsTemplate.gradle`、`gradleTemplate.properties` |
-| ⚙️ **渲染管线适配** | URP 移动端渲染配置优化 |
-| 📋 **Input System** | 触屏输入绑定，虚拟 Gamepad 映射 |
+| Feature | Description |
+|---------|-------------|
+| 🎮 **Virtual Joystick** | Floating on-screen stick — appears on touch, controls direction via drag, hides on release |
+| ⏸️ **Mobile UI** | Pause button and other mobile-specific UI controls |
+| 🔧 **Gradle Templates** | `baseProjectTemplate.gradle`, `settingsTemplate.gradle`, `gradleTemplate.properties` |
+| ⚙️ **Render Pipeline** | URP rendering settings optimized for mobile |
+| 📋 **Input System** | Touchscreen input bindings with virtual Gamepad mapping |
 
-### 安卓构建步骤
+### How to Build for Android
 
-1. 切换到 `feature/android-build` 分支
-2. Unity 中 **File → Build Settings → Android**，点击 **Switch Platform**
-3. 确保 Player Settings 中 Scripting Backend 为 **IL2CPP**
-4. 点击 **Build** 或 **Build And Run**
+1. Switch to the `feature/android-build` branch
+2. In Unity, go to **File → Build Settings → Android**, click **Switch Platform**
+3. Ensure Scripting Backend is set to **IL2CPP** in Player Settings
+4. Click **Build** or **Build And Run**
 
 ## 🚀 Getting Started
 
@@ -132,14 +132,14 @@ git clone https://github.com/henan-23/DOTS_Survivor.git
 3. Open `Assets/Scenes/GameScene.unity`
 4. Press **Play**
 
-> 📱 如需安卓构建，请先切换到 `feature/android-build` 分支（参见上方 [Android Build](#-android-build-安卓打包) 章节）
+> 📱 For Android builds, switch to the `feature/android-build` branch first (see [Android Build](#-android-build) section above)
 
 ### Controls
 
 | Input | Action |
 |-------|--------|
 | WASD / Arrow Keys | Move (PC) |
-| 虚拟摇杆 (触屏) | Move (Android) |
+| Virtual Joystick (Touch) | Move (Android) |
 | *(none)* | Auto-attack (fully automatic) |
 
 ## 📸 Screenshots
