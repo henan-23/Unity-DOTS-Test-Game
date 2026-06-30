@@ -94,22 +94,52 @@ All performance-critical systems use `[BurstCompile]` for near-native speed:
 - Burst package
 - Universal Render Pipeline (URP)
 
+## 📱 Android Build (安卓打包)
+
+> ✅ 本项目已完成安卓平台适配，可以完美打包到 Android 设备运行。
+
+切换到 **`feature/android-build`** 分支即可获取安卓构建所需的全部配置：
+
+```bash
+git checkout feature/android-build
+```
+
+### 安卓分支包含的改动
+
+| 内容 | 说明 |
+|------|------|
+| 🎮 **虚拟摇杆** | 浮动式触屏摇杆，触摸时出现、拖动控制方向、抬起后隐藏 |
+| ⏸️ **移动端 UI** | 暂停按钮等移动端专用 UI 控件 |
+| 🔧 **Gradle 模板** | `baseProjectTemplate.gradle`、`settingsTemplate.gradle`、`gradleTemplate.properties` |
+| ⚙️ **渲染管线适配** | URP 移动端渲染配置优化 |
+| 📋 **Input System** | 触屏输入绑定，虚拟 Gamepad 映射 |
+
+### 安卓构建步骤
+
+1. 切换到 `feature/android-build` 分支
+2. Unity 中 **File → Build Settings → Android**，点击 **Switch Platform**
+3. 确保 Player Settings 中 Scripting Backend 为 **IL2CPP**
+4. 点击 **Build** 或 **Build And Run**
+
 ## 🚀 Getting Started
 
 1. Clone the repository
 ```bash
-git clone https://github.com/henan-23/Unity-DOTS-Test-Game.git
+git clone https://github.com/henan-23/DOTS_Survivor.git
 ```
 
 2. Open in Unity 6+
-3. Open `Assets/Scenes/Game.unity`
+3. Open `Assets/Scenes/GameScene.unity`
 4. Press **Play**
+
+> 📱 如需安卓构建，请先切换到 `feature/android-build` 分支（参见上方 [Android Build](#-android-build-安卓打包) 章节）
 
 ### Controls
 
 | Input | Action |
 |-------|--------|
-| WASD / Arrow Keys | Move |
+| WASD / Arrow Keys | Move (PC) |
+| 虚拟摇杆 (触屏) | Move (Android) |
 | *(none)* | Auto-attack (fully automatic) |
 
 ## 📸 Screenshots
